@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "991875942762",
+    "project_id": "testing-1-42282",
+    "storage_bucket": "testing-1-42282.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:991875942762:android:ec765984105e235047bd13",
+        "android_client_info": {
+          "package_name": "edu.unikom.firebasecrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj5exG9Pfc3HdMcn2hZRBN2qyijDK1ukI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

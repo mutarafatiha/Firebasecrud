@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Book Library</string>
+    
+    <!-- Main Activity -->
+    <string name="search_hint">Cari buku berdasarkan judul atau penulis...</string>
+    <string name="total_books">Total Buku</string>
+    <string name="available_books">Tersedia</string>
+    <string name="empty_library_title">Belum ada buku</string>
+    <string name="empty_library_subtitle">Mulai menambahkan buku ke perpustakaan Anda</string>
+    <string name="add_book">Tambah Buku Baru</string>
+    
+    <!-- Book Form -->
+    <string name="book_title">Judul Buku</string>
+    <string name="book_author">Penulis</string>
+    <string name="book_description">Deskripsi</string>
+    <string name="book_genre">Genre</string>
+    <string name="book_year">Tahun Terbit</string>
+    <string name="book_image_url">URL Gambar</string>
+    <string name="book_rating">Rating</string>
+    <string name="book_availability">Ketersediaan</string>
+    <string name="available">Tersedia</string>
+    <string name="borrowed">Dipinjam</string>
+    
+    <!-- Actions -->
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="confirm_delete">Apakah Anda yakin ingin menghapus buku ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    
+    <!-- Messages -->
+    <string name="book_added">Buku berhasil ditambahkan</string>
+    <string name="book_updated">Buku berhasil diperbarui</string>
+    <string name="book_deleted">Buku berhasil dihapus</string>
+    <string name="error_occurred">Terjadi kesalahan</string>
+    <string name="loading">Memuat...</string>
+    <string name="no_results">Tidak ada hasil ditemukan</string>
+    
+    <!-- Validation -->
+    <string name="field_required">Field ini wajib diisi</string>
+    <string name="invalid_year">Tahun tidak valid</string>
+    <string name="invalid_url">URL tidak valid</string>
+    
+    <!-- Genres -->
+    <string name="genre_fiction">Fiksi</string>
+    <string name="genre_nonfiction">Non-Fiksi</string>
+    <string name="genre_mystery">Misteri</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_science_fiction">Sci-Fi</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_biography">Biografi</string>
+    <string name="genre_history">Sejarah</string>
+    <string name="genre_other">Lainnya</string>
+</resources>
